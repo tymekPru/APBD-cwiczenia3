@@ -48,6 +48,7 @@ public static class DaneUczelni
             new Przedmiot { Id = 3, Nazwa = "Analiza Danych w C#", Kategoria = "Analytics", Ects = 6, ProwadzacyId = 3, DataStartu = new DateTime(2026, 4, 1), DataZakonczenia = new DateTime(2026, 7, 10) },
             new Przedmiot { Id = 4, Nazwa = "Chmura dla Programistow", Kategoria = "Cloud", Ects = 5, ProwadzacyId = 2, DataStartu = new DateTime(2026, 4, 10), DataZakonczenia = new DateTime(2026, 7, 15) },
             new Przedmiot { Id = 5, Nazwa = "Bazy Danych Aplikacyjnych", Kategoria = "Databases", Ects = 6, ProwadzacyId = 1, DataStartu = new DateTime(2026, 5, 5), DataZakonczenia = new DateTime(2026, 7, 25) },
+            new Przedmiot { Id = 7, Nazwa = "TEST", Kategoria = "Databases", Ects = 6, ProwadzacyId = 1, DataStartu = new DateTime(2026, 4, 20), DataZakonczenia = new DateTime(2026, 7, 25) },
             new Przedmiot { Id = 6, Nazwa = "Testowanie Oprogramowania", Kategoria = "Quality", Ects = 4, ProwadzacyId = 4, DataStartu = new DateTime(2026, 3, 22), DataZakonczenia = new DateTime(2026, 6, 18) }
         ]);
 
@@ -68,7 +69,8 @@ public static class DaneUczelni
             new Zapis { Id = 13, StudentId = 8, PrzedmiotId = 6, DataZapisu = new DateTime(2026, 3, 3), OcenaKoncowa = 3.5, CzyAktywny = true },
             new Zapis { Id = 14, StudentId = 8, PrzedmiotId = 2, DataZapisu = new DateTime(2026, 3, 5), OcenaKoncowa = null, CzyAktywny = true },
             new Zapis { Id = 15, StudentId = 5, PrzedmiotId = 5, DataZapisu = new DateTime(2026, 3, 6), OcenaKoncowa = 4.5, CzyAktywny = false },
-            new Zapis { Id = 16, StudentId = 6, PrzedmiotId = 3, DataZapisu = new DateTime(2026, 3, 7), OcenaKoncowa = null, CzyAktywny = true }
+            new Zapis { Id = 16, StudentId = 6, PrzedmiotId = 3, DataZapisu = new DateTime(2026, 3, 7), OcenaKoncowa = null, CzyAktywny = true },
+            new Zapis { Id = 17, StudentId = 6, PrzedmiotId = 7, DataZapisu = new DateTime(2026, 3, 7), OcenaKoncowa = null, CzyAktywny = true }
         ]);
 
         _zainicjalizowano = true;
